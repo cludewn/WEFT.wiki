@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "repository": "cludewn/WEFT",
+  "sourceSha": "8fe5b96771f71c6a39e72c93d4173b0037525504",
+  "pages": [
+    {
+      "path": "Audit-and-Privacy-ja.md",
+      "sha256": "5c2d55bbf3d85850d6d1548269e0235b2c385ecd3a55fdc52872cd4dbc1ccd4b"
+    },
+    {
+      "path": "Audit-and-Privacy.md",
+      "sha256": "a5905eecab7759521ef96d7d98a612931b6e938c148894d9b44ad38cd07affba"
+    },
+    {
+      "path": "Automatic-Close-ja.md",
+      "sha256": "d931a3947d2cb985809a5535a52b0bfee8a05b0f579a20dafc7accf1a77d443c"
+    },
+    {
+      "path": "Automatic-Close.md",
+      "sha256": "4eae3e3b7d889cbd6049c26b59c400454b4aca367165f48babfecb4eb611af63"
+    },
+    {
+      "path": "Backup-and-Recovery-ja.md",
+      "sha256": "6d9c69c1d69e206546ad80d731f3f8cbeea63e00794e46950e6f27e221831b2c"
+    },
+    {
+      "path": "Backup-and-Recovery.md",
+      "sha256": "80758c4ce58f4e0746be9327e98b72d6f76b3bdd5fd3244c211a703b9029d907"
+    },
+    {
+      "path": "Bulk-Thread-Close-ja.md",
+      "sha256": "91f3a47bb10675cc0de68fc212a99ff6218678ce453b6e38700f4664a148621c"
+    },
+    {
+      "path": "Bulk-Thread-Close.md",
+      "sha256": "f4258c561f9b383f821de9d7e97ff6f250fce34267c5bf5a1665a1944d56f5ef"
+    },
+    {
+      "path": "Command-Reference-ja.md",
+      "sha256": "dce518b9963059a58838babc277125629d5928122b672fc56800abb904b2e7ad"
+    },
+    {
+      "path": "Command-Reference.md",
+      "sha256": "35dd1fd03c118ec61d48b2525966726d1666e7291be3679af71288a0268d673b"
+    },
+    {
+      "path": "Commands-Config-ja.md",
+      "sha256": "c1368dd6cb40125f31aff211737c0e19cc277fd95768df4cb77bcf994327b393"
+    },
+    {
+      "path": "Commands-Config.md",
+      "sha256": "863b89d0c53457368bc8bce63d827c765371d9fb17b1c5dce59970cab4bd9b81"
+    },
+    {
+      "path": "Commands-Message-ja.md",
+      "sha256": "e10e9a8a05881da7530df58288cf20d3772a001e6900cfe3d3e60182c6e0e251"
+    },
+    {
+      "path": "Commands-Message.md",
+      "sha256": "091fba37407501ddd80d991d2685f76902bc81e7ca8cb338ed1ee2a7cd1eaf61"
+    },
+    {
+      "path": "Commands-Thread-ja.md",
+      "sha256": "ed85865d6f9dd2277b173a331f1c0e796d7cd6e53e1bf84312668d759b599510"
+    },
+    {
+      "path": "Commands-Thread.md",
+      "sha256": "bb483649a7d8f4e51e071eae1ab73db8056cb14c7ddcaa8441d176edad753e75"
+    },
+    {
+      "path": "Configuration-ja.md",
+      "sha256": "62754553c938168c779f475a9a3aec76a45b4868fd9445eca97a8a04b1b2021b"
+    },
+    {
+      "path": "Configuration.md",
+      "sha256": "acb3adc85b6ed68b8dafb4b62c9678c3cccf123a6ebb13447e942e83d1f310f9"
+    },
+    {
+      "path": "Home-ja.md",
+      "sha256": "def297a16e7ad826a0d36fd2c27a79cead01403e739fe5d38d90c6848c36d6d4"
+    },
+    {
+      "path": "Home.md",
+      "sha256": "7a364248aedb9b4ebb13d09a0f8247c8ef2c278c6f6ffdc8332f5e547bd04b81"
+    },
+    {
+      "path": "Installation-and-Setup-ja.md",
+      "sha256": "f150d0d85e4fb9d74a15d2320e19da9568c8094e9b2041968c140906f9e57a7e"
+    },
+    {
+      "path": "Installation-and-Setup.md",
+      "sha256": "a389788010a51e3b7248d3663ba7ffba9c178db264b46f576ad02373aebe06b3"
+    },
+    {
+      "path": "Link-Previews-ja.md",
+      "sha256": "47a3639f476f468a4baabcd13b7e6c802e7455f3f70cf076551b58e02d579011"
+    },
+    {
+      "path": "Link-Previews.md",
+      "sha256": "5ede4203d57c5e365828747ed0426675c429fa1a3b730efa996e621ceb6da478"
+    },
+    {
+      "path": "Managed-Messages-ja.md",
+      "sha256": "2953f2baed740d783b873081d81d3a719b612cdfd949292cd2e11c168851d73f"
+    },
+    {
+      "path": "Managed-Messages.md",
+      "sha256": "ac42a6c9782924f05a07e5a0c572f552c6bff0c0d7b1fe2f82689d74baa481f4"
+    },
+    {
+      "path": "Operations-ja.md",
+      "sha256": "048f3c10024c9a212b86e0ac5fb2b8c11009e7c1d24b1f101e7d3ac3869f5c9a"
+    },
+    {
+      "path": "Operations.md",
+      "sha256": "d0e7b0e65f4115b428280cb44b821dbc1dbe69fb1beca6604e1a103d6d66b633"
+    },
+    {
+      "path": "Scheduled-Messages-ja.md",
+      "sha256": "544328d7a57adb72ee6ea909d623e8acadcfd7a2c50e9f8d8aa7b111bf3d794c"
+    },
+    {
+      "path": "Scheduled-Messages.md",
+      "sha256": "2b73c5edc30cc9fcaed6163d0570db2ce0079fa1cedc75d756f37ba2417c1de2"
+    },
+    {
+      "path": "Scheduled-Thread-Close-ja.md",
+      "sha256": "7bf2bfe88a53f585041a9423b9d51dd4d44aa5c2692a3c59324faa39e7fb5c08"
+    },
+    {
+      "path": "Scheduled-Thread-Close.md",
+      "sha256": "00fcbd07a1743f5242b067fede683f8e30fa1b3e229485c8bd422cb27aec9d6a"
+    },
+    {
+      "path": "Thread-Lifecycle-ja.md",
+      "sha256": "8ad0d58a32ae38e7e2d66c1e04fa75cf73698181cc7e6a8c356e5a7bcc3b26aa"
+    },
+    {
+      "path": "Thread-Lifecycle.md",
+      "sha256": "320d41892ff4c51884bc35278c05c057719d2b7ba98756a4b5a15756afc92db2"
+    },
+    {
+      "path": "Timezones-and-Scheduling-ja.md",
+      "sha256": "866028675acc794a74f2c6e47ae582a1fd7943e2d853ac3d92fed7004ff21584"
+    },
+    {
+      "path": "Timezones-and-Scheduling.md",
+      "sha256": "4bc1ffc2fd138c040d592b4bcfb46541144c3a87e58d3e198b3d974047c1631a"
+    },
+    {
+      "path": "Troubleshooting-ja.md",
+      "sha256": "8ee1573e754d62bba897be645b835c2478cb99f9e2d752ffc87a6805ac16d113"
+    },
+    {
+      "path": "Troubleshooting.md",
+      "sha256": "f138f58a2b59781e094881a0c189dce06db64e4c7d0d5a029464cfeed5a4181f"
+    },
+    {
+      "path": "_Sidebar.md",
+      "sha256": "506998a2d5a3a612875ee2956302049a24d7bcd31c2792ca959f8a48068021e9"
+    }
+  ]
+}
