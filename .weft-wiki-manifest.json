@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "cludewn/WEFT",
-  "sourceSha": "8fe5b96771f71c6a39e72c93d4173b0037525504",
+  "sourceSha": "59d1b3e987c89f17d13a776d08f41b7ba35e11ab",
   "pages": [
     {
       "path": "Audit-and-Privacy-ja.md",
@@ -77,11 +77,11 @@
     },
     {
       "path": "Home-ja.md",
-      "sha256": "def297a16e7ad826a0d36fd2c27a79cead01403e739fe5d38d90c6848c36d6d4"
+      "sha256": "432957f7caa00816a3b3676f4dab0d7960c9c4f682ac6c1c7a5916a3a13b23e2"
     },
     {
       "path": "Home.md",
-      "sha256": "7a364248aedb9b4ebb13d09a0f8247c8ef2c278c6f6ffdc8332f5e547bd04b81"
+      "sha256": "512f022934a746753f545ba4983f877c6dcceb767b3902f2a398ff546b9d66da"
     },
     {
       "path": "Installation-and-Setup-ja.md",
