@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "cludewn/WEFT",
-  "sourceSha": "59d1b3e987c89f17d13a776d08f41b7ba35e11ab",
+  "sourceSha": "1cef9dd4f861a12b67cc786e7383e7a30f2bd4ba",
   "pages": [
     {
       "path": "Audit-and-Privacy-ja.md",
@@ -109,11 +109,11 @@
     },
     {
       "path": "Operations-ja.md",
-      "sha256": "048f3c10024c9a212b86e0ac5fb2b8c11009e7c1d24b1f101e7d3ac3869f5c9a"
+      "sha256": "424d54d1d5ae5759ca37310bbb8bafc37e9c3d87262ac1ed83d9ae72b9377551"
     },
     {
       "path": "Operations.md",
-      "sha256": "d0e7b0e65f4115b428280cb44b821dbc1dbe69fb1beca6604e1a103d6d66b633"
+      "sha256": "c4cf702d83ec2949c6fd034c8f135aefff084d2c642ebf32c3016c0e60f2692b"
     },
     {
       "path": "Scheduled-Messages-ja.md",
