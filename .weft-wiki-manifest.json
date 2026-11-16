@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "cludewn/WEFT",
-  "sourceSha": "1cef9dd4f861a12b67cc786e7383e7a30f2bd4ba",
+  "sourceSha": "813ac2d1adbed1a7b0986cc8d6cab41896025e68",
   "pages": [
     {
       "path": "Audit-and-Privacy-ja.md",
@@ -133,11 +133,11 @@
     },
     {
       "path": "Thread-Lifecycle-ja.md",
-      "sha256": "8ad0d58a32ae38e7e2d66c1e04fa75cf73698181cc7e6a8c356e5a7bcc3b26aa"
+      "sha256": "ceaf605289be5c13a8125ac3eb6bd31edb9bc1f8f0614446519c328301227cac"
     },
     {
       "path": "Thread-Lifecycle.md",
-      "sha256": "320d41892ff4c51884bc35278c05c057719d2b7ba98756a4b5a15756afc92db2"
+      "sha256": "4afbc6d908976a14d9576f16211a056a1df59cb4ac273a6dcb1ccf29a01a6ae5"
     },
     {
       "path": "Timezones-and-Scheduling-ja.md",
