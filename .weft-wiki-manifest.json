@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "cludewn/WEFT",
-  "sourceSha": "4fb0391b34318c1a43a8a3344c9245de6828b6c5",
+  "sourceSha": "c65de4f953e1b2cee15cf1ebe98cdea64e0140e5",
   "pages": [
     {
       "path": "Audit-and-Privacy-ja.md",
@@ -21,11 +21,11 @@
     },
     {
       "path": "Backup-and-Recovery-ja.md",
-      "sha256": "6d9c69c1d69e206546ad80d731f3f8cbeea63e00794e46950e6f27e221831b2c"
+      "sha256": "588c71b79930c2e213a4150d7a4417166acf7b7f55195810ac8a696eff5f7fa9"
     },
     {
       "path": "Backup-and-Recovery.md",
-      "sha256": "80758c4ce58f4e0746be9327e98b72d6f76b3bdd5fd3244c211a703b9029d907"
+      "sha256": "129a2ae59726ed957bc00f0eaa19cff5cf92e110e6b5344b93bbbcde31ff4f85"
     },
     {
       "path": "Bulk-Thread-Close-ja.md",
@@ -85,11 +85,11 @@
     },
     {
       "path": "Installation-and-Setup-ja.md",
-      "sha256": "273f0953a03a0f82560f386ada0be40fb28d7b5b4634d1aa32ca423c22ce02f8"
+      "sha256": "0861de9ee69605fb074149c5fecf83f55cef0db901fe66db9aff11bf6c2afaa9"
     },
     {
       "path": "Installation-and-Setup.md",
-      "sha256": "cdc37bfdf7398f2c6674f89fba5d81030bf9158b3b79b6c00794f6ce2232f976"
+      "sha256": "f5f347d84ec29d71e7e4f07447b30d5df8221044a1c74f8c6e04baadfe72f7e6"
     },
     {
       "path": "Link-Previews-ja.md",
@@ -109,11 +109,11 @@
     },
     {
       "path": "Operations-ja.md",
-      "sha256": "424d54d1d5ae5759ca37310bbb8bafc37e9c3d87262ac1ed83d9ae72b9377551"
+      "sha256": "5685f9a8d2335778a80216ffc38bc65e3cb6e8c13b9085a1635cf3baaaff1a4f"
     },
     {
       "path": "Operations.md",
-      "sha256": "c4cf702d83ec2949c6fd034c8f135aefff084d2c642ebf32c3016c0e60f2692b"
+      "sha256": "8bd7378e2e020e807710a31644435243a6123a0addfa999909f46a69e158d3dd"
     },
     {
       "path": "Scheduled-Messages-ja.md",
@@ -149,11 +149,11 @@
     },
     {
       "path": "Troubleshooting-ja.md",
-      "sha256": "8ee1573e754d62bba897be645b835c2478cb99f9e2d752ffc87a6805ac16d113"
+      "sha256": "54a25dcdaf24a44b23c26dd85f71427b38012234559fc418273e10c0c3240e65"
     },
     {
       "path": "Troubleshooting.md",
-      "sha256": "f138f58a2b59781e094881a0c189dce06db64e4c7d0d5a029464cfeed5a4181f"
+      "sha256": "22cadd85316ab38d17b639a6d56ae888c31b4bb00d7af49d82c534a9100d8e93"
     },
     {
       "path": "_Sidebar.md",
